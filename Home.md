@@ -1,6 +1,6 @@
 Welcome to the EnvyCrates wiki!
 
-Example crate:
+Example crate (put in `config/EnvyCrates/crates`):
 ```json
 {
 	"type": "simple",
